@@ -3,7 +3,6 @@
 - 📚 Atualmente estudando as linguagens de programação C, Python e JavaScript
 - 🧠 Sempre buscando aprender mais sobre desenvolvimento e tecnologia
 - 💻 Gosto de trabalhar tanto com front-end quanto com back-end
-- Meus Certificados
 
 ---
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -11,9 +10,10 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ---
 ### Certificados Profissionalizantes
-<a href="https://github.com/Geovanna-Borges" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://drive.google.com/file/d/1oAmyVKw_okehf9Z9Ha_N6Db-diBq-Fga/view?usp=sharing" target="_blank">
+  Abrir arquivo no Drive
 </a>
+
 
 ### 🌐 Onde me encontrar
 <a href="https://github.com/Geovanna-Borges" target="_blank"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/></a>
